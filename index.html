@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zholud Anastasiia – Decades of Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1. HEADLINE SECTION -->
+  <div id="headline-section">
+    <h1>Decades of Style</h1>
+    <p class="tagline">Four eras. Four looks. One endless love for fashion.</p>
+  </div>
+
+  <!-- 2. DESCRIPTION SECTION -->
+  <div id="description-section">
+    <p>
+      Fashion is more than clothing — it is a mirror of culture, attitude, and identity.
+      This timeline traces how women's style evolved across four decades, from the grunge-meets-glamour spirit of the 1990s to the bold, boundary-breaking aesthetics of the 2020s.
+      Each era brought its own icons, silhouettes, and statements that continue to influence what we wear today.
+    </p>
+
+    <p>
+      Want to explore further? Visit
+      <a href="https://www.vogue.com/fashion" target="_blank">Vogue</a>
+      for the latest in fashion history and trends.
+    </p>
+
+    <p>Key trends that defined modern women's fashion:</p>
+    <ul>
+      <li>The rise of minimalism and "quiet luxury"</li>
+      <li>Streetwear crossing into high fashion</li>
+      <li>Sustainability becoming a style statement</li>
+      <li>Vintage and thrift culture going mainstream</li>
+    </ul>
+
+    <p><em>Use the slider below to travel through the decades and discover each era's defining look.</em></p>
+  </div>
+
+  <!-- 3. TIMELINE SECTION -->
+  <div id="timeline-section">
+    <div id="slider-container">
+      <span class="decade-label">1990s</span>
+      <input type="range" id="timeline-slider" min="0" max="3" step="1" value="0" />
+      <span class="decade-label">2020s</span>
+    </div>
+
+    <div id="scene-display">
+      <p id="scene-date"></p>
+      <h2 id="scene-headline"></h2>
+      <img id="scene-image" src="" alt="Fashion era" />
+      <p id="scene-description"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
